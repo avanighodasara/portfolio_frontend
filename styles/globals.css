@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI";
+  background: #0a0f1c;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 10%;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+}
+
+.hero-text span {
+  color: #4f46e5;
+}
+
+.hero-text button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #4f46e5;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 10%;
+}
+
+h2 {
+  color: #4f46e5;
+  margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill {
+  background: #1e293b;
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+
+/* PROJECTS */
+.projects {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+}
+
+/* FOOTER */
+footer {
+  background: #020617;
+  text-align: center;
+  padding: 20px;
+}
